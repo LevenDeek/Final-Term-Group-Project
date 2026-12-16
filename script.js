@@ -175,4 +175,8 @@ if (inquiryForm && formStatus) {
 
 // Footer year
 const currentYear = document.getElementById('currentYear');
+<<<<<<< HEAD
 if (currentYear) currentYear.textContent = String(new Date().getFullYear());
+=======
+if (currentYear) currentYear.textContent = String(new Date().getFullYear());
+>>>>>>> 3c9ed34babbeb356e489b5c572d54f35c42871be
